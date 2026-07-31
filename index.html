@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Anderson Santiago — imóveis selecionados e atendimento personalizado." />
+    <title>Anderson Santiago | Imóveis extraordinários</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Início">
+        <span class="brand-mark">AS</span>
+        <span><strong>Anderson Santiago</strong><small>Consultoria imobiliária</small></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#imoveis">Imóveis</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema"><span>☀</span><span>●</span></button>
+        <button class="outline-btn" data-open-chat>Falar com Anderson</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-shade"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow"><span></span> CURADORIA • CONFIANÇA • EXCLUSIVIDADE</p>
+          <h1>Seu próximo capítulo<br />começa <em>aqui.</em></h1>
+          <p class="hero-copy">Mais do que encontrar um imóvel, é sobre reconhecer o lugar que combina com a vida que você quer viver.</p>
+          <div class="hero-actions"><a class="primary-btn" href="#imoveis">Explorar imóveis <b>↗</b></a><button class="text-btn" data-open-chat>Conte o que você procura <span>→</span></button></div>
+        </div>
+        <div class="hero-stats">
+          <div><strong>+12</strong><span>anos de mercado</span></div><div><strong>98%</strong><span>de clientes satisfeitos</span></div><div><strong>24h</strong><span>para o primeiro contato</span></div>
+        </div>
+        <a class="scroll-hint" href="#imoveis">DESCUBRA <span>↓</span></a>
+      </section>
+
+      <section class="search-wrap reveal" aria-label="Busca de imóveis">
+        <div class="search-box">
+          <label>ONDE VOCÊ QUER MORAR?<input id="location" placeholder="Cidade ou bairro" /></label>
+          <label>TIPO DE IMÓVEL<select id="type"><option>Todos os tipos</option><option>Casa</option><option>Apartamento</option><option>Cobertura</option></select></label>
+          <label>FAIXA DE VALOR<select><option>Qualquer valor</option><option>Até R$ 800 mil</option><option>R$ 800 mil — R$ 1,5 mi</option><option>Acima de R$ 1,5 mi</option></select></label>
+          <button id="searchButton" class="search-btn" aria-label="Buscar">⌕ <span>Buscar</span></button>
+        </div>
+      </section>
+
+      <section class="section properties" id="imoveis">
+        <div class="section-head reveal"><div><p class="eyebrow dark"><span></span> OPORTUNIDADES SELECIONADAS</p><h2>Imóveis em <em>destaque</em></h2></div><p>Uma seleção cuidadosa de lugares únicos, escolhidos para diferentes estilos de vida.</p></div>
+        <div class="cards" id="propertyCards">
+          <article class="property-card reveal" data-type="Casa" data-location="campinas alphaville">
+            <div class="property-photo photo-one"><span class="tag">EXCLUSIVIDADE</span><button aria-label="Favoritar">♡</button></div>
+            <div class="property-info"><small>ALPHAVILLE • CAMPINAS</small><h3>Casa Horizonte</h3><div class="features"><span>▱ 420 m²</span><span>♢ 4 suítes</span><span>▣ 4 vagas</span></div><strong>R$ 3.850.000</strong><button data-open-chat>Ver detalhes <span>→</span></button></div>
+          </article>
+          <article class="property-card reveal" data-type="Apartamento" data-location="são paulo vila nova conceição">
+            <div class="property-photo photo-two"><span class="tag soft">NOVO</span><button aria-label="Favoritar">♡</button></div>
+            <div class="property-info"><small>VILA NOVA CONCEIÇÃO • SP</small><h3>Residência Áurea</h3><div class="features"><span>▱ 185 m²</span><span>♢ 3 suítes</span><span>▣ 3 vagas</span></div><strong>R$ 2.490.000</strong><button data-open-chat>Ver detalhes <span>→</span></button></div>
+          </article>
+          <article class="property-card reveal" data-type="Cobertura" data-location="são paulo pinheiros">
+            <div class="property-photo photo-three"><span class="tag">VISTA LIVRE</span><button aria-label="Favoritar">♡</button></div>
+            <div class="property-info"><small>PINHEIROS • SÃO PAULO</small><h3>Cobertura Essenza</h3><div class="features"><span>▱ 278 m²</span><span>♢ 3 suítes</span><span>▣ 3 vagas</span></div><strong>R$ 4.120.000</strong><button data-open-chat>Ver detalhes <span>→</span></button></div>
+          </article>
+        </div>
+        <p class="empty" id="emptyState">Nenhum imóvel encontrado. Experimente outros filtros ou fale com nosso atendimento.</p>
+      </section>
+
+      <section class="about section" id="sobre">
+        <div class="about-visual reveal"><div class="monogram">AS</div><div class="quote">“O imóvel certo não é apenas um endereço. É a decisão que transforma o seu amanhã.”</div></div>
+        <div class="about-copy reveal"><p class="eyebrow dark"><span></span> ATENDIMENTO QUE ENTENDE VOCÊ</p><h2>Negócios com propósito.<br /><em>Relações com confiança.</em></h2><p>Anderson Santiago une conhecimento de mercado, escuta atenta e uma curadoria criteriosa para tornar cada decisão mais segura, simples e especial.</p><div class="pill-list"><span>✓ Curadoria personalizada</span><span>✓ Negociação estratégica</span><span>✓ Suporte do início às chaves</span></div><button class="primary-btn" data-open-chat>Vamos conversar <b>↗</b></button></div>
+      </section>
+
+      <section class="cta" id="contato"><p>PRONTO PARA DAR O PRÓXIMO PASSO?</p><h2>O imóvel ideal pode estar<br />a uma <em>conversa</em> de distância.</h2><button class="light-btn" data-open-chat>Falar com Anderson <span>↗</span></button></section>
+    </main>
+
+    <footer><div class="brand"><span class="brand-mark">AS</span><span><strong>Anderson Santiago</strong><small>Consultoria imobiliária</small></span></div><p>Atendimento personalizado para encontrar o lugar certo.</p><span>Projeto demonstrativo • 2026</span></footer>
+
+    <button class="whatsapp" data-open-chat aria-label="Abrir atendimento"><span class="pulse"></span><b>◉</b><i>Atendimento<br /><strong>online agora</strong></i></button>
+    <div class="chat-backdrop" id="chatBackdrop"></div>
+    <aside class="chat" id="chat" aria-label="Atendimento inteligente">
+      <div class="chat-head"><div class="ai-avatar">AS</div><div><strong>Assistente do Anderson</strong><span><i></i> Online agora</span></div><button id="closeChat" aria-label="Fechar">×</button></div>
+      <div class="chat-body" id="chatBody"><div class="message bot">Olá! 👋 Sou o assistente virtual do Anderson. Posso ajudar você a encontrar um imóvel que combine com seus planos.</div><div class="message bot">O que você procura neste momento?</div><div class="quick-replies"><button>Quero comprar um imóvel</button><button>Quero vender meu imóvel</button><button>Estou só pesquisando</button></div></div>
+      <form class="chat-input" id="chatForm"><input id="chatInput" placeholder="Digite sua mensagem..." autocomplete="off" /><button aria-label="Enviar">➤</button></form>
+      <a class="whats-link" id="whatsLink" href="https://wa.me/5500000000000?text=Ol%C3%A1%20Anderson!%20Vim%20pelo%20seu%20site." target="_blank" rel="noreferrer">Continuar pelo WhatsApp ↗</a>
+    </aside>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
